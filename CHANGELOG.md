@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Built with Go 1.26.12 and `golang.org/x/net` 0.64.0. This clears the
+  vulnerabilities `govulncheck` found reachable from the provider in Go 1.26.10's
+  `net/http` and `golang.org/x/net` 0.60.0, including GO-2026-6859, GO-2026-7049,
+  GO-2026-7051 and GO-2026-7052.
+
 ---
 
 ## [0.3.2] - 2026-05-06
